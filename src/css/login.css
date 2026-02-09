@@ -1,0 +1,118 @@
+
+
+.home {
+    display: flex;
+    flex-direction: row ;
+    font-size: 1vw;
+    position: fixed;
+    background-color: rgb(114, 63, 90);
+    padding-left: 0vw;
+    justify-content: center;
+    outline: 3px solid black;
+
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 100vh;
+    outline: 3px solid black;
+ margin: 0;
+ 
+      /* fill full viewport width */
+    height: 100vh;   /* fill full viewport height */
+     /* include padding & border in size */
+}
+
+.home button{
+  width:10vw;
+  
+}
+.home h1{
+  color: rgb(32, 27, 27);
+  width: 30vw;
+}
+.home h2{
+  padding-left: 0;
+  width: 50vw;
+  font-size: 5vw;
+  color: white;
+}
+.intro{
+  
+  
+  width: 50vw;
+  padding-left: 0vw;
+  padding-top: 10vh;
+ 
+ 
+}
+.intro section{
+  padding-left: 0;
+}
+.intro h2{
+  transform: translateX(-17vw);
+  transform: translateY(3vw);
+  transform: translateX(-17vw);
+  
+  font-size: 4vw;
+  height: fit-content;
+  
+}
+.intro h1{
+  
+  color: white;
+  font-size: 2vw;
+  height: fit-content;
+  animation-name: move;
+  animation-duration: 6s;
+  animation-iteration-count: infinite;
+  
+
+  
+  transform: translateX(-5.7vw);
+}
+@keyframes move {
+  from {transform:translateX(6vw);}
+
+  to {transform: translateX(-2vw);}
+
+  
+}
+.intro p{
+  font-size: 1.5vw;
+  color: white;
+  width: 35vw;
+  text-shadow: 0 0 10px #0ff
+ 
+
+
+}
+
+.signin{
+  display: flex;
+  justify-content: center;
+  flex-direction: column;
+  align-items: center;
+  background-color: rgb(207, 148, 189);
+  height: 50vh;
+  transform:translateY(30vh);
+  padding: 0vw;
+  border-radius: 50px;
+  width: 23vw;
+  box-shadow: 20px 20px 20px black;
+  outline: 5px solid black;
+}
+.signin h1{
+  font-size: 2vw;
+  
+}
+.signin button{
+  background-color: rgb(66, 48, 48);
+  border-radius: 25px;
+  color: white;
+  box-shadow: 10px 10px 10px black;
+}
+.signin button:hover{
+  box-shadow: 20px 20px 20px black;
+  
+
+}
